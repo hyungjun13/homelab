@@ -37,7 +37,7 @@ services:
     container_name: immich_machine_learning
     # For hardware acceleration, add one of -[armnn, cuda, rocm, openvino, rknn] to the image tag.
     # Example tag: ${IMMICH_VERSION:-release}-cuda
-    image: ghcr.io/immich-app/immich-machine-learning:v3.4.2-openvino
+    image: ghcr.io/immich-app/immich-machine-learning:v3.4.1-openvino
     devices:
       - /dev/dri:/dev/dri
     volumes:
